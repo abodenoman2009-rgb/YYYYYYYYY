@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+html, body, #__next { height: 100%; }
+body { font-family: "Segoe UI", "Noto Kufi Arabic", "Noto Sans Arabic", Tahoma, system-ui, sans-serif; }
+
+.maplibregl-ctrl-attrib { font-size: 10px !important; }
+.maplibregl-ctrl-scale { font-size: 10px !important; }
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(148,163,184,.4); border-radius: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+@keyframes pulse-ring { 0% { transform: scale(.6); opacity: 1; } 100% { transform: scale(2.2); opacity: 0; } }
+.pulse-ring { animation: pulse-ring 1.6s ease-out infinite; }
+
+@keyframes fadeSlideUp { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.fade-slide-up { animation: fadeSlideUp .25s ease-out; }
+
+.glass { background: rgba(15,23,42,.82); backdrop-filter: blur(14px); border: 1px solid rgba(148,163,184,.18); }
+.glass-light { background: rgba(255,255,255,.92); backdrop-filter: blur(14px); border: 1px solid rgba(15,23,42,.08); }
